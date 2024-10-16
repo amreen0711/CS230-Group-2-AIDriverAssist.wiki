@@ -107,17 +107,17 @@ Employees are a key stakeholder in AIDriverAssist. Employees will be in charge o
 
 **C.4 Ethical Safeguards:**
 
-**Objective 1: **
+**Objective 1:**
 
 There are many precautions we can take to address the privacy concerns of the startup. The startup can hire experts in the field who can follow through and establish the privacy regulations of the state and country to make sure whatever data the company receives is legal. They are ethical data privacy experts the startup can team up with. You can seek professionals in the data privacy field through consultants, and organizations, such as the International Association of Privacy Professionals (IAPP) [3] or Future of Privacy Forums [2]. The safeguards will be implemented through clarity, the customers will be able to choose which data they would like to share. Any features, such as location, driving habits, and MPG, cannot be used without being explained to the customer under full transparency. The customer will know when the AIDriverAssist is in effect through a small flashing blue button that will turn on when the user is ready. The measurement of the effectiveness of the safeguards can be expressed through customer feedback, analyzing which features users prefer, and surveys. These methods will allow us to know what we need to improve as a company. 
 
 
-**Objective 2: **
+**Objective 2:**
 
 In regards to ethical safeguards, I believe a transparent data consent process must be used which includes disclosure to the driver, consent from the driver, and an ongoing agreement between the user and the driver. These safeguards will  protect user privacy and ensure ethical data handling by involving key stakeholders, using transparent consent practices, creating regular reports, and maintaining disclosure about data sharing. We will ensure this works by measuring user feedback, report results, and compliance monitoring. A reference for transparent consent and privacy audits listed was from a Harvard Business Review by Hossein Rahnama and Alex Pentland called [2] “The New Rules of Data Privacy”. This article explains how important it is to be clear and to inform consent processes and regular privacy audits to make sure that the companies are creating a trust between them and the customer by protecting their data privacy.
 
 
-**Objective 3: **
+**Objective 3:**
 
 To ensure that ethical safeguards are implemented into AIDriverAssist, the company will work together with automakers, privacy advocates, and the feedback of customers to create a procedure in which data privacy is respected and upheld. Similarly to the [2] Association for Computer Machinery, a clear code of ethics will help keep employees and other stakeholders accountable. As the startup works with experts in data privacy, it will be made mandatory for AIDriverAssist to be transparent with data use to customers and other stakeholders. The effectiveness of implementing a code of ethics and working with experts in data privacy can be measured by how many issues arise. If work is being done and there are many issues regarding data privacy violations, experts will know how to resolve the issues and the startup will make it clear that anything similar must be fixed. 
 
