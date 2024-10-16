@@ -13,7 +13,7 @@ A few questions that came up related to serving our customers as a company which
 
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
-(Amreen)_ Objective 1:_ Improve driver safety & behavior through AIDriverAssist
+(Amreen) _Objective 1:_ Improve driver safety & behavior through AIDriverAssist
 
 Key Result 1: Achieve AIDriverAssist technology integration in at least one more automaker
 
