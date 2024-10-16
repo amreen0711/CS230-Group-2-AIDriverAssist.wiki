@@ -3,14 +3,23 @@ Company Name: AIDriverAssist
 Item 1: Ethical Business Plan
 
 Company Name: AI Driver Assist
+
 Long-Term Vision Statement:
+
 The goal of the AIDriverAssist is to use vehicle cameras to monitor speed, grade the driving ability of the driver, give input on what a driver should or should not do, record the amount of laws broken (such as speed, accidentally scratching someone's car and driving away, texting while driving, etc., gives input on what speed to go to save gas (mpg) on highway/city, automatically brakes if car is going too fast and is about to crash. This technology records speed and constantly graphs and inputs data to file a report for the driver at the end of each day/week/month/year. The idea originated from similar experiences of seeing a lack of safe drivers in our daily lives. The purpose and value of AIDriverAssist is to lower vehicle collisions, decrease road safety law infractions, and improve driver behavior. 
+
 A few questions that came up related to serving our customers as a company which includes: How will AIDriverAssist affect the number of car accidents that happen per year? How does this differentiate from a car without AIDriverAssist and why is it better to have it? How can we ensure our customers' satisfaction? How can we build and maintain trust with our customers ensuring their control over the data and privacy while improving driver behavior?
+
 C. Strategy with Ethical Impacts AND Ethical Safeguards:
+
 (Amreen) Objective 1: Improve driver safety & behavior through AIDriverAssist
+
 Key Result 1: Achieve AIDriverAssist technology integration in at least one more automaker
+
 Key Result 2: Reduce accidents by 2% within first 3 months of product use
+
 Key Result 3: Collect and analyze data from at least 200 drivers to improve MPG in the city algorithm
+
 (Tiffany) Objective 2: Strengthen Driver Privacy Protection and ensure ethical data usage 
 Key Result 1: Ensure drivers and users give consent for data, 100% compliance within first drive
 Key Result 2: Ensure 100% compliance with data privacy laws such as CCPA (California Consumer Privacy Act)
