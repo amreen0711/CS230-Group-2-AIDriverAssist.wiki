@@ -9,7 +9,16 @@
 
 The goal of the AIDriverAssist is to use vehicle cameras to monitor speed, grade the driving ability of the driver, give input on what a driver should or should not do, record the amount of laws broken (such as speed, accidentally scratching someone's car and driving away, texting while driving, etc., gives input on what speed to go to save gas (mpg) on highway/city, automatically brakes if car is going too fast and is about to crash. This technology records speed and constantly graphs and inputs data to file a report for the driver at the end of each day/week/month/year. The idea originated from similar experiences of seeing a lack of safe drivers in our daily lives. The purpose and value of AIDriverAssist is to lower vehicle collisions, decrease road safety law infractions, and improve driver behavior. 
 
-A few questions that came up related to serving our customers as a company which includes: How will AIDriverAssist affect the number of car accidents that happen per year? How does this differentiate from a car without AIDriverAssist and why is it better to have it? How can we ensure our customers' satisfaction? How can we build and maintain trust with our customers ensuring their control over the data and privacy while improving driver behavior?
+**A few questions that came up related to serving our customers as a company which includes:** 
+
+How will AIDriverAssist affect the number of car accidents that happen per year?
+AIDriverAssist will make sure to use its technology to give an in-depth analysis of a driver's ability to drive so they may improve on their driving habits. It will reduce accidents with its collision assist.
+
+How does this differentiate from a car without AIDriverAssist and why is it better to have it? 
+A car without AIDriverAssist will not be able to resist car accidents and the driver will not know of their bad driving habits. Regular cars cannot analyze a driver’s behavior for signs of driving under the influence by checking if the driver is suddenly braking or unusual steering wheel movement and protect their driver. 
+
+How can we ensure our customers' satisfaction? How can we build and maintain trust with our customers ensuring their control over the data and privacy while improving driver behavior?
+We can ensure our customers' satisfaction by gaining back feedback and ensuring they know everything about AIDriverAssist and its many features. We can maintain and build trust ensuring control over the data and privacy by asking for data consent, having clear data policies that the customer understands, and regular updates on changes to privacy policies. We will make sure customers have full ownership of their data which they can review, delete, and edit at any given time.
 
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
