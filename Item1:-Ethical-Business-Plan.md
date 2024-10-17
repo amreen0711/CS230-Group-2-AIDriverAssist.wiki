@@ -53,54 +53,55 @@ Key result 3: Public awareness campaign on ethical data use, reaching at least 5
 Our first objective for the company is to improve driver safety and behavior through the AIDriverAssist within the first three months. One key milestone to accomplish this is achieving the AIDriverAssist to partner with another automaker company. This way we can have a difference in our other key milestones. Our second key objective for this startup to succeed is to reduce accidents by two percent within the first three months of product use. Our third key result to reach our objective is to analyze data from at least 200 drivers to improve MPG in the city algorithm. This way customers get the best report possible and increased driver safety. Our stakeholders would be automakers with which we partner up with, drivers, law enforcement, investors, and the company’s employees. All of these stakeholders are important because they can provide us with feedback and help to complete our objectives. For example, our stakeholder automakers will want to increase the safety features in their cars with our AIDriverAssist, and through them, our startup can gain more partnerships. Drivers can provide us feedback on what to improve and be safe. Law enforcement, another stakeholder, could improve traffic law enforcement and public safety with the permission of driving data by drivers. The investors of the company are also very important stakeholders as they will closely monitor the company and its longevity. Employees such as engineers are crucial towards the company’s success because they will be creating, developing, and selling the product at hand. Our customer base demographics will include mostly bad drivers who buy the car because they are interested in our collision brake assist. In most areas, teenagers are more likely to get into an accident from ages sixteen to nineteen. This means most of our customers will be concerned parents. Most adults prioritize safety and fuel efficiency so our customers will be from ages twenty-five to sixty years old. As for income, our customers will probably be middle to upper class because they are more likely to be interested in a vehicle involving advanced safety features. The location where customers buy the most cars with AIDriverAssist will be in the urban and suburban areas because these are areas with more complex driving situations, such as pedestrians, traffic, and complicated roads. 
 
 
-**C.1.2 OKR2 - Data Privacy Risks**
+****C.1.2 OKR2 - Data Privacy Risks****
 
  One objective is to strengthen driver privacy protection and ensure ethical data usage. We want to ensure that all personal information is handled with a high standard in regards to consent and legal compliance. We will have to obtain explicit, informed consent from all of the drivers that use our product to ensure that the driver knows that their data is being collected during every drive as long as they allow us to. This makes sure that the driver is fully aware of what data is being collected and they must agree to its usage from the beginning. In addition, we will have to focus on legal compliance by making sure that we are complying with data privacy laws including the California Consumer Privacy Act (CCPA). This will ensure that the user data is handled properly and responsibly and it will give our customer’s trust in our company to secure their data.
 
 In addition, we can also assess our users to make sure that they are understanding our data collection process. We will conduct a survey of 1,000 users to assess understanding of data collection to improve clarity by 20%. We believe that this is important because every user should be aware and understand what is being used and collected at our company. This will create customer loyalty as well as ensuring we are doing our part as a company to protect our user’s information. In regards to income, race, gender, and interests, we strive to keep everyone’s privacy data secure. We would like to have AIDriverAssist be available to all people.
 
 
-**C.1.3 OKR3 - Customer’s Trust & Satisfaction**
+****C.1.3 OKR3 - Customer’s Trust & Satisfaction****
 
  One of our objectives is to manage stakeholder trust through communication and laying out ethical safeguards. Our first key milestone for this objective is to conduct 5 workshops with automakers, privacy advocates, and government officials discussing ethical practice and data protection/privacy policies to align within 3 months. This way, more issues involving privacy and data will be addressed and resolved. Our next key milestone is to establish customer feedback with a target of resolving 95% of ethical concerns within the first 36 hours. This way, the most pressing issues will be resolved as fast as possible. Our third key milestone for this objective is a public awareness campaign on ethical data use. Our goal is to reach at least 500,000 drivers and gain 15% engagement by the drivers by the end of the first three months. The stakeholders for this objective include, Automakers, customers, employees, and the government. First, Automakers will work closely with AIDriverAssist to make sure that data privacy is not violated in any way or form during the implementation of technology to vehicles. Second, Customers will serve a major role in providing feedback to better ensure any potential mistakes or violations of data privacy are avoided and addressed. Third, AIDriverAssist employees will work with privacy advocates to more accurately take on any issues revolving around data privacy and safeguards. Finally, government officials will help with the use of data that is made public, such as data that will help law enforcement. The base demographics of our customers may include those who have trouble following road safety laws, those that do not feel secure with their overall driving skill, those learning how to drive, and everyday customers who wish to drive safely and efficiently. 
 
 
-**C.2 Metrics:**
+****C.2 Metrics:****
 
 
 
 
 
 
-C.2.1 OKR1 - Driver Safety & Behavior
+**C.2.1 OKR1 - Driver Safety & Behavior**
 
-Key Result 1: To achieve AIDriverAssist technology integration in at least one more automaker. Firstly, we would sign a contract with a new automaker by a specified deadline in this case 3 months. Count the number of partnerships or contracts signed with automakers. Track the timeline and the number of months left to ensure the goal is met.
+**Key Result 1:** To achieve AIDriverAssist technology integration in at least one more automaker. Firstly, we would sign a contract with a new automaker by a specified deadline in this case 3 months. Count the number of partnerships or contracts signed with automakers. Track the timeline and the number of months left to ensure the goal is met.
 
-Key Result 2: To reduce accidents by 2% within the first 3 months of product use we would analyze the accident rate percentage reduction among AIDriverAssist users compared to a car with no AIDriverAssist. To do this we would need to analyze accident data from drivers using AIDriverAssist, comparing it to previous accident data from before AIDriverAssist existed. We would ensure this data covers the first 3 months of our product being used.
-Key Result 3: We would collect and analyze data from at least 200 drivers to improve MPG in the city algorithm. We need drivers contributing data to the algorithm which is targeted to be 200 or more drivers. To measure this we would track the number of unique drivers who opt into sharing data through AIDriverAssist for analysis. Next, we would measure the time it takes to reach the 200-driver goal and assess the algorithm’s performance improvements in the city for MPG from the data that we collected to improve our product.
+**Key Result 2:** To reduce accidents by 2% within the first 3 months of product use we would analyze the accident rate percentage reduction among AIDriverAssist users compared to a car with no AIDriverAssist. To do this we would need to analyze accident data from drivers using AIDriverAssist, comparing it to previous accident data from before AIDriverAssist existed. We would ensure this data covers the first 3 months of our product being used.
 
-
-
-
-C.2.2 OKR2 - Data Privacy Risks
-
-Key Result 1: Our first key result is to ensure drivers and users give consent for data,100% compliance within the first drive. In order to measure this, we will need the percentage of users who provide consent during the initial setup or first drive and it will be tracked through system logs that record whether consent is given at the start. Then, we will measure the number of consents received divided by the total number of new users.
+**Key Result 3:** We would collect and analyze data from at least 200 drivers to improve MPG in the city algorithm. We need drivers contributing data to the algorithm which is targeted to be 200 or more drivers. To measure this we would track the number of unique drivers who opt into sharing data through AIDriverAssist for analysis. Next, we would measure the time it takes to reach the 200-driver goal and assess the algorithm’s performance improvements in the city for MPG from the data that we collected to improve our product.
 
 
-Key Result 2: Our second key result is to ensure 100% compliance with data privacy laws such as CCPA (California Consumer Privacy Act). We can ensure this by measuring the number of data privacy audits conducted and measuring it by counting the total number of internal and external audits conducted over a period. In addition to that, we can measure the percentage of compliance issues identified and resolved. We can measure that by measuring the number of compliance issues found during audits and how many were resolved by looking at feedback from an external audit or the individual confirming compliance status.
 
 
-Key Result 3: Our third key result is to conduct a survey of 1,000 users to assess understanding of data collection to improve clarity by 20%. We would need to look at the number of surveys completed and measure that by tracking the total number of users who complete the survey. Another way we can do this is to increase in understanding scores from similar surveys. We can measure this by conducting a  follow-up survey and measure the percentage increase from the baseline score, aiming for a 20% improvement.
+**C.2.2 OKR2 - Data Privacy Risks**
+
+**Key Result 1:** Our first key result is to ensure drivers and users give consent for data,100% compliance within the first drive. In order to measure this, we will need the percentage of users who provide consent during the initial setup or first drive and it will be tracked through system logs that record whether consent is given at the start. Then, we will measure the number of consents received divided by the total number of new users.
 
 
-C.2.3 OKR3- Customer Trust & Satisfaction
-
-Key Result 1: Conduct 5 workshops with automakers, privacy advocates, and government officials discussing ethical practice and data protection/privacy policies to align within 3 months. We can track the number of workshops completed against the target of 5 within the 3 months. Use workshop attendance records or sign-in sheets.
+**Key Result 2:** Our second key result is to ensure 100% compliance with data privacy laws such as CCPA (California Consumer Privacy Act). We can ensure this by measuring the number of data privacy audits conducted and measuring it by counting the total number of internal and external audits conducted over a period. In addition to that, we can measure the percentage of compliance issues identified and resolved. We can measure that by measuring the number of compliance issues found during audits and how many were resolved by looking at feedback from an external audit or the individual confirming compliance status.
 
 
-Key Result 2: Establish customer feedback to resolve 95% ethical concerns within 36 hours. To make sure this happens, we track the percentage of ethical concerns resolved within 36 hours using a customer service management system. Record resolution time and calculate the proportion that meets the 36-hour benchmark.
+**Key Result 3:** Our third key result is to conduct a survey of 1,000 users to assess understanding of data collection to improve clarity by 20%. We would need to look at the number of surveys completed and measure that by tracking the total number of users who complete the survey. Another way we can do this is to increase in understanding scores from similar surveys. We can measure this by conducting a  follow-up survey and measure the percentage increase from the baseline score, aiming for a 20% improvement.
 
-Key Result 3: Public awareness campaign on ethical data use, reaching at least 500,000 drivers and gaining a 15% engagement by drivers by the end of three months (Quarter). In order to make sure the campaign is doing well, we can measure the campaign's reach using analytics tools (e.g., social media insights, email marketing reports, or website traffic analytics) to track the number of drivers exposed to the campaign. This way we know if it needs more work or different tactics to reach our goal of 500,000 drivers.
+
+**C.2.3 OKR3- Customer Trust & Satisfaction**
+
+**Key Result 1:** Conduct 5 workshops with automakers, privacy advocates, and government officials discussing ethical practice and data protection/privacy policies to align within 3 months. We can track the number of workshops completed against the target of 5 within the 3 months. Use workshop attendance records or sign-in sheets.
+
+
+**Key Result 2:** Establish customer feedback to resolve 95% ethical concerns within 36 hours. To make sure this happens, we track the percentage of ethical concerns resolved within 36 hours using a customer service management system. Record resolution time and calculate the proportion that meets the 36-hour benchmark.
+
+**Key Result 3:** Public awareness campaign on ethical data use, reaching at least 500,000 drivers and gaining a 15% engagement by drivers by the end of three months (Quarter). In order to make sure the campaign is doing well, we can measure the campaign's reach using analytics tools (e.g., social media insights, email marketing reports, or website traffic analytics) to track the number of drivers exposed to the campaign. This way we know if it needs more work or different tactics to reach our goal of 500,000 drivers.
 
 
 **C.3 Ethical Impact(s)/Issue(s):**
