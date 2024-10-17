@@ -66,7 +66,8 @@ In addition, we can also assess our users to make sure that they are understandi
 
  One of our objectives is to manage stakeholder trust through communication and laying out ethical safeguards. Our first key milestone for this objective is to conduct 5 workshops with automakers, privacy advocates, and government officials discussing ethical practice and data protection/privacy policies to align within 3 months. This way, more issues involving privacy and data will be addressed and resolved. Our next key milestone is to establish customer feedback with a target of resolving 95% of ethical concerns within the first 36 hours. This way, the most pressing issues will be resolved as fast as possible. Our third key milestone for this objective is a public awareness campaign on ethical data use. Our goal is to reach at least 500,000 drivers and gain 15% engagement by the drivers by the end of the first three months. The stakeholders for this objective include, Automakers, customers, employees, and the government. First, Automakers will work closely with AIDriverAssist to make sure that data privacy is not violated in any way or form during the implementation of technology to vehicles. Second, Customers will serve a major role in providing feedback to better ensure any potential mistakes or violations of data privacy are avoided and addressed. Third, AIDriverAssist employees will work with privacy advocates to more accurately take on any issues revolving around data privacy and safeguards. Finally, government officials will help with the use of data that is made public, such as data that will help law enforcement. The base demographics of our customers may include those who have trouble following road safety laws, those that do not feel secure with their overall driving skill, those learning how to drive, and everyday customers who wish to drive safely and efficiently. 
 
-**C.2 Metrics: **
+
+**C.2 Metrics:**
 Complete OKRs within the first 3 months.
 
 
