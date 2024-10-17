@@ -18,7 +18,7 @@ How does this differentiate from a car without AIDriverAssist and why is it bett
 A car without AIDriverAssist will not be able to resist car accidents and the driver will not know of their bad driving habits. Regular cars cannot analyze a driver’s behavior for signs of driving under the influence by checking if the driver is suddenly braking or unusual steering wheel movement and protect their driver. 
 
 How can we ensure our customers' satisfaction? How can we build and maintain trust with our customers ensuring their control over the data and privacy while improving driver behavior?
-We can ensure our customers' satisfaction by gaining back feedback and ensuring they know everything about AIDriverAssist and its many features. We can maintain and build trust ensuring control over the data and privacy by asking for data consent, having clear data policies that the customer understands, and regular updates on changes to privacy policies. We will make sure customers have full ownership of their data which they can review, delete, and edit at any given time.
+We can ensure our customers' satisfaction by gaining back feedback and ensuring they know everything about AIDriverAssist and its many features. We can maintain and build trust ensuring control over the data and privacy by asking for data consent, having clear data policies that the customer understands, and regular updates on changes to privacy policies. We will make sure customers have full ownership of their data which they can review, delete, and edit at any given time. There is also strong data encryption and a secure way to guarantee it is the driver looking at the data, not anyone else. 
 
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
