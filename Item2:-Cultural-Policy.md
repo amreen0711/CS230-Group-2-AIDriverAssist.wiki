@@ -5,14 +5,14 @@
 
 **C. Summary:**
 
-Data Protection
+1. Data Protection
 
-Transparency
+2. Transparency
 
-Ethical
+3. Ethical
 
-Innovative
+4. Innovative
 
-Trust Building
+5. Trust Building
 
-Safety
+6. Safety
