@@ -170,3 +170,5 @@ To ensure that ethical safeguards are implemented into AIDriverAssist, the compa
 ![](https://github.com/amreen0711/CS230-Group-2-AIDriverAssist/blob/d3340ea7fbacffaaf97d60213ee4251d752e4bda/Screenshot%20(583).png)
 
 ![](https://github.com/amreen0711/CS230-Group-2-AIDriverAssist/blob/bac59c5bcb8bb7c43628c960d9a528b5f8837cb1/Screenshot%20(584).png)
+
+![](https://github.com/amreen0711/CS230-Group-2-AIDriverAssist/blob/bf48dc24f70e5b197b730464f5ff03d26db1a1d7/Screenshot%20(585).png)
