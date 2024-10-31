@@ -169,3 +169,4 @@ To ensure that ethical safeguards are implemented into AIDriverAssist, the compa
 
 
 
+![](https://mail.google.com/mail/u/0?ui=2&ik=d1e3191919&attid=0.1&permmsgid=msg-a:r5638607310744974223&th=192e49ca5151c76e&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ9sk4YdZf7gvU4m56DYENbKurMXwBojx7PI66G1V-vaWjgz2uHCkZ4VwEy7Fw3rlbGL5vhIOHh0Ae-GY-Mw_L5vraYsyKS9HWPfVzcPzojpfd2CY9y4gUB3ZUM&disp=emb&realattid=ii_m2xutgwt0)
