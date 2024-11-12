@@ -20,7 +20,7 @@ We can ensure our customers' satisfaction by gaining back feedback and ensuring 
 
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
-(Amreen) _OKR 1:_ Improve driver safety & behavior through AIDriverAssist
+**(Amreen) _OKR 1:**_ Improve driver safety & behavior through AIDriverAssist
 
 Key Result 1: Achieve AIDriverAssist technology integration in at least one more automaker
 
@@ -28,7 +28,7 @@ Key Result 2: Reduce accidents by 2% within first 3 months of product use
 
 Key Result 3: Collect and analyze data from at least 200 drivers to improve MPG in the city algorithm
 
-(Tiffany) _OKR 2:_ Strengthen Driver Privacy Protection and ensure ethical data usage 
+**(Tiffany) _OKR 2:**_ Strengthen Driver Privacy Protection and ensure ethical data usage 
 
 Key Result 1: Ensure drivers and users give consent for data, 100% compliance within first drive
 
@@ -36,7 +36,7 @@ Key Result 2: Ensure 100% compliance with data privacy laws such as CCPA (Califo
 
 Key Result 3: Conduct a survey of 1,000 users to access understanding of data collection to improve clarity by 20%
 
-(Nathan) _Objective 3:_ Manage stakeholder trust through communication and laying out ethical safeguards.
+**(Nathan) _Objective 3:**_ Manage stakeholder trust through communication and laying out ethical safeguards.
 
 Key result 1: Conduct 5 workshops with automakers, privacy advocates, and government officials discussing ethical practice and data protection/privacy policies to align within 3 months
 
