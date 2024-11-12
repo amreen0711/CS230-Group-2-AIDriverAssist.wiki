@@ -1,7 +1,7 @@
 
-**Item 3: **
+**Item 3:**
 
-**A. Core Items **
+**A. Core Items**
 
 **a. Driver Safety & Behavior**
 
