@@ -7,7 +7,7 @@
 
 The goal of the AIDriverAssist is to use vehicle cameras to monitor speed, grade the driving ability of the driver, give input on what a driver should or should not do, record the amount of laws broken (such as speed, accidentally scratching someone's car and driving away, texting while driving, etc., gives input on what speed to go to save gas (mpg) on highway/city, automatically brakes if car is going too fast and is about to crash. This technology records speed and constantly graphs and inputs data to file a report for the driver at the end of each day/week/month/year. The idea originated from similar experiences of seeing a lack of safe drivers in our daily lives. The purpose and value of AIDriverAssist is to lower vehicle collisions, decrease road safety law infractions, and improve driver behavior. 
 
-**A few questions that came up related to serving our customers as a company which includes:** 
+**A few key questions that came up related to serving our customers as a company which includes:** 
 
 How will AIDriverAssist affect the number of car accidents that happen per year?
 AIDriverAssist will make sure to use its technology to give an in-depth analysis of a driver's ability to drive so they may improve on their driving habits. It will reduce accidents with its collision assist.
